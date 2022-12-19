@@ -15,6 +15,8 @@ After completing the implementation, you need to test and evaluate your optimiza
 
 RocksDB borrows significant code from the open source [leveldb](https://code.google.com/p/leveldb/) project and does a lot of performance optimization. It performs better than LevelDB under many real workloads and TiKV uses it as storage engine. However, RocksDB has a higher amount of code and is more difficult to learn. As a beginner's course for KV storage, TinyDB requires you to complete the course with LevelDB. Besides, if you already have the knowledge of LSM-tree or enough coding ability, TinyDB also provide code based on the RocksDB.
 
+TinyDB uses LevelDB as the storage engine by default. If you want to change it to RocksDB, just rename folder `kv/storage/standalone_storage` to `kv/storage/standalone_storage_ldb` and folder `kv/storage/standalone_storage_rdb` to `kv/storage/standalone_storage`.
+
 ## Code Structure
 
 ## Build TinyDB from Source
