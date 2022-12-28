@@ -13,7 +13,7 @@ After completing the implementation, you need to test and evaluate your optimiza
 ### LevelDB/RocksDB
 [LevelDB](https://github.com/google/leveldb)/[RocksDB](https://github.com/facebook/rocksdb) is a storage engine for server workloads on various storage media, with the initial focus on fast storage (especially Flash storage). It is a C++ library to store key-value pairs. It supports both point lookups and range scans, and provides different types of ACID guarantees.
 
-RocksDB borrows significant code from the open source [leveldb](https://code.google.com/p/leveldb/) project and does a lot of performance optimization. It performs better than LevelDB under many real workloads and TiKV uses it as storage engine. However, RocksDB has a higher amount of code and is more difficult to learn. As a beginner's course for KV storage, TinyDB requires you to complete the course with LevelDB. Besides, if you already have the knowledge of LSM-tree or enough coding ability, TinyDB also provide code based on the RocksDB.
+RocksDB borrows significant code from the open source [leveldb](https://code.google.com/google/leveldb/) project and does a lot of performance optimization. It performs better than LevelDB under many real workloads and TiKV uses it as storage engine. However, RocksDB has a higher amount of code and is more difficult to learn. As a beginner's course for KV storage, TinyDB requires you to complete the course with LevelDB. Besides, if you already have the knowledge of LSM-tree or enough coding ability, TinyDB also provide code based on the RocksDB.
 
 TinyDB uses LevelDB as the storage engine by default. If you want to change it to RocksDB, just rename folder `kv/storage/standalone_storage` to `kv/storage/standalone_storage_ldb` and folder `kv/storage/standalone_storage_rdb` to `kv/storage/standalone_storage`.
 
@@ -23,8 +23,10 @@ TinyDB uses LevelDB as the storage engine by default. If you want to change it t
 
 ### Prerequisites
 
-* `git`: The source code of TinyKV is hosted on GitHub as a git repository. To work with git repository, please [install `git`](https://git-scm.com/downloads).
-* `go`: TinyKV is a Go project. To build TinyKV from source, please [install `go`](https://golang.org/doc/install) with version greater or equal to 1.13.
+* `git`: The source code of TinyDB is hosted on GitHub as a git repository. To work with git repository, please [install `git`](https://git-scm.com/downloads).
+* `go`: TinyDB is a Go project. To build TinyDB from source, please [install `go`](https://golang.org/doc/install) with version greater or equal to 1.13.
+* `leveldb`: LevelDB is a storage engine of TinyDB, please [install `leveldb`](https://github.com/google/leveldb) with version greater or equal to 1.7.
+* `rocksdb`: RocksDB is also a storage engine of TinyDB, please [install `rocksdb`](https://github.com/facebook/rocksdb) with version greater or equal to 5.16.
 
 ### Clone
 
