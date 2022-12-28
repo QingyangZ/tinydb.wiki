@@ -21,5 +21,47 @@ TinyDB uses LevelDB as the storage engine by default. If you want to change it t
 
 ## Build TinyDB from Source
 
+### Prerequisites
+
+* `git`: The source code of TinyKV is hosted on GitHub as a git repository. To work with git repository, please [install `git`](https://git-scm.com/downloads).
+* `go`: TinyKV is a Go project. To build TinyKV from source, please [install `go`](https://golang.org/doc/install) with version greater or equal to 1.13.
+
+### Clone
+
+Clone the source code to your development machine.
+
+```bash
+git clone https://github.com/QingyangZ/tinydb
+```
+
+### Build
+
+Build TinyDB from the source code.
+
+```bash
+cd tinydb
+make
+```
+
+### Go-ycsb Test
+
+Build go-ycsb and test TinyDB
+
+```bash
+cd go-ycsb
+make
+```
+
+#### Load
+
+```bash
+./bin/go-ycsb load tinydb -P workloads/workloada
+```
+
+#### Run
+```bash
+./bin/go-ycsb run tinydb -P workloads/workloada
+```
+
 ## Open Questions
 1. We are now considering whether the course is based on [LevelDB](https://github.com/google/leveldb) or [RocksDB](https://github.com/facebook/rocksdb). 
