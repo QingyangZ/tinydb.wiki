@@ -13,6 +13,8 @@ KV Separation is inspired by the paper WiscKey published in the FAST Conference,
 * The range operations become inefficient, because it changes from a sequential read to a sequential read plus multiple random reads. With the parallel IO capability of SSD, this loss can be offset as much as possible, which is due to the strong random access performance of SSD.
 
 ## Code Guidance
+### Prerequisites
+
 ### Write
 Unlike LevelDB, the KV pairs are first written to the vLog file. The record written to the memtable and SST files is actually <key,address>. The address points to the offset of the KV pairs in the vLog file.
 
