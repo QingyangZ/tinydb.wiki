@@ -16,7 +16,7 @@ KV Separation is inspired by the paper WiscKey published in the FAST Conference,
 ### Prerequisites
 `leveldb`: the basic storage engine of TinyDB. Please learn the architecture of LSM-Tree by its wiki or readme text. In terms of code, you should at least know the implemetation of Read(function `DBImpl::Get` in `leveldb/db/db_impl.cc`), Write(function `DBImpl::Write` in `leveldb/db/db_impl.cc`) and Compaction(function `DBImpl::BackgroundCompaction` in `leveldb/db/db_impl.cc`). 
 
-`rocksdb`: if you plan to implement it on rocksdb, please learn and understand the implemetation of its Read(function `DBImpl::Get` in `rocksdb/db/db_impl/db_impl.cc`), Write(function `DBImpl::Write` in `leveldb/db/db_impl.cc`) and Compaction(function `DBImpl::BackgroundCompaction` in `leveldb/db/db_impl.cc`).
+`rocksdb`: if you already have a good understanding of leveldb and plan to implement the project on rocksdb, please learn the implemetation of its Read(function `DBImpl::Get` in `rocksdb/db/db_impl/db_impl.cc`), Write(function `DBImpl::Write` in `leveldb/db/db_impl.cc`) and Compaction(function `DBImpl::BackgroundCompaction` in `leveldb/db/db_impl.cc`).
 
 ### Write
 Unlike LevelDB, the KV pairs are first written to the vLog file. The record written to the memtable and SST files is actually <key,address>. The address points to the offset of the KV pairs in the vLog file.
